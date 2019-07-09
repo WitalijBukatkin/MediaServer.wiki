@@ -1,1 +1,2 @@
+- [Медиа-сервер презентация](https://github.com/WitalijBukatkin/MediaServer/files/3373550/-.pptx)
 - [Медиа-сервер текст](https://github.com/WitalijBukatkin/MediaServer/files/3373510/-.docx)
