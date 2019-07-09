@@ -1,1 +1,1 @@
-![](https://github.com/WitalijBukatkin/MediaServer)
+Hardware and software complex "Media Server"
