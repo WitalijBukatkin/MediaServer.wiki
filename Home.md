@@ -1,1 +1,1 @@
-Welcome to the MediaServer wiki!
+![](https://github.com/WitalijBukatkin/MediaServer)
