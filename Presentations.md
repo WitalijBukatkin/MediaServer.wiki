@@ -1,2 +1,4 @@
 - [Медиа-сервер презентация](https://github.com/WitalijBukatkin/MediaServer/blob/master/doc/Presentation/%D0%9C%D0%B5%D0%B4%D0%B8%D0%B0-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80.pptx)
 - [Медиа-сервер текст](https://github.com/WitalijBukatkin/MediaServer/blob/master/doc/Presentation/%D0%9C%D0%B5%D0%B4%D0%B8%D0%B0-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80.docx)
+- [Video Mobile](https://github.com/WitalijBukatkin/MediaServer/blob/master/doc/Presentation/Video%20Mobile.mp4)
+- [Video PC](https://github.com/WitalijBukatkin/MediaServer/blob/master/doc/Presentation/Video%20PC.mp4)
